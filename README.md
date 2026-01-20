@@ -1,4 +1,4 @@
-# 2025-Summer-Tokyo-Studio
+# Smart-City-Tokyo-Studio
 
 ## Nihonbashi Digital Twin for Urban Risk and Regeneration
 
